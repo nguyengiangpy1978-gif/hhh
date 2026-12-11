@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Kỉ niệm 10A3 - 11A3 - 12A3</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #ffeef3;
+        }
+
+        h1 {
+            color: #d65b87;
+            padding: 25px;
+        }
+
+        button {
+            background-color: pink;
+            border: none;
+            padding: 12px 25px;
+            margin: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .album {
+            display: none;
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        img {
+            width: 200px;
+            height: 150px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>THANH XUÂN 10A3 - 11A3 - 12A3</h1>
+
+    <p>Ba năm học – Một hành trình – Một thời thanh xuân</p>
+
+    <h2>Chọn lớp để xem kỉ niệm</h2>
+
+    <button onclick="xemLop('lop10')">Lớp 10A3</button>
+    <button onclick="xemLop('lop11')">Lớp 11A3</button>
+    <button onclick="xemLop('lop12')">Lớp 12A3</button>
+
+    <div id="lop10" class="album">
+        <h2>KỈ NIỆM LỚP 10A3</h2>
+
+        <img src="images/10a3-1.jpg">
+        <img src="images/10a3-2.jpg">
+        <img src="images/10a3-3.jpg">
+
+        <p>Những ngày đầu tiên dưới mái trường.</p>
+        <button onclick="dongAlbum()">Quay lại</button>
+    </div>
+
+    <div id="lop11" class="album">
+        <h2>KỈ NIỆM LỚP 11A3</h2>
+
+        <img src="images/11a3-1.jpg">
+        <img src="images/11a3-2.jpg">
+        <img src="images/11a3-3.jpg">
+
+        <p>Một năm học với thật nhiều niềm vui.</p>
+        <button onclick="dongAlbum()">Quay lại</button>
+    </div>
+
+    <div id="lop12" class="album">
+        <h2>KỈ NIỆM LỚP 12A3</h2>
+
+        <img src="images/12a3-1.jpg">
+        <img src="images/12a3-2.jpg">
+        <img src="images/12a3-3.jpg">
+
+        <p>Năm cuối cấp – Những kỉ niệm không thể quên.</p>
+        <button onclick="dongAlbum()">Quay lại</button>
+    </div>
+
+    <h2>LỜI KẾT</h2>
+
+    <p>
+        Cảm ơn vì đã cùng nhau trải qua ba năm thanh xuân.
+        Dù sau này mỗi người một con đường,
+        chúng ta vẫn sẽ nhớ về 10A3, 11A3 và 12A3.
+    </p>
+
+    <script>
+        function xemLop(id) {
+            dongAlbum();
+            document.getElementById(id).style.display = "block";
+        }
+
+        function dongAlbum() {
+            document.getElementById("lop10").style.display = "none";
+            document.getElementById("lop11").style.display = "none";
+            document.getElementById("lop12").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
